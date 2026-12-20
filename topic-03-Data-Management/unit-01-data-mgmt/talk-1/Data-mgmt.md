@@ -1,3 +1,3 @@
-# Data Management I
+# Data Management 2
 
-Dealing with missing values, recoding, nulls
+Secondary variables and Descriptive Statistics
